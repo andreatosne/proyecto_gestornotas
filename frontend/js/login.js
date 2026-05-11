@@ -1,5 +1,5 @@
 document.querySelector('form').addEventListener('submit', async (e) => {
-    e.preventDefault(); // Evita que la página se recargue
+    e.preventDefault(); 
 
     const correo = document.getElementById('exampleInputEmail1').value;
     const password = document.getElementById('exampleInputPassword1').value;
@@ -14,7 +14,7 @@ document.querySelector('form').addEventListener('submit', async (e) => {
         const data = await response.json();
 
         if (data.success) {
-            // Según tu DB: 1 es Profe, 2 es Estudiante
+          
             if (data.id_rol == 1) {
                 alert("Bienvenido Profesor");
                 window.location.href = './docente/inicio_docente.html';
