@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar-custom {
+    background-color: #1B3A5C !important;
+}
+
+.navbar-custom .navbar-brand,
+.navbar-custom .nav-link {
+    color: #ffffff !important;
+}
+
+
+.navbar-custom .nav-link:hover {
+    color: #d1d1d1 !important;
+}
+
+.navbar-toggler-icon {
+    filter: invert(1);
+}
+
+.bg-inicio {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('../img/2.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    height: 100vh; 
+}
+.navbar-brand img {
+    max-height: 140px; 
+    width: auto;      
+    transition: transform 0.3s; 
+}
+
+.navbar-brand img:hover {
+    transform: scale(1.1);
+}
+
+#navbarNav{
+    margin-left: 1080px;
+
+}
+.div-inicio{
+background-color: rgba(255, 255, 255, 0.9); 
+    color: #333333; 
+    
+    width: 20%;       
+    max-width: 500px; 
+    
+    margin: 50px auto;
+    padding: 30px;     
+    
+    border-radius: 10px; 
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2); 
+    
+    min-height: 200px; 
+}
+.btn-ingreso {
+    background-color: #1B3A5C !important;
+    color: #ffffff;
+    
+  
+
+}
+.btn-calificacion{
+    margin-top: 3%;
+    background-color: #1B3A5C;
+    color: #ffffff;
+    margin-left: 80%;
+
+}
+.text1{
+    color: #333333;
+    margin-top: 20px;
+    margin-left: 20px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
